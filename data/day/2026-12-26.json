@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "seed": 20261226,
+  "inbound": [
+    {
+      "event_id": 1,
+      "time": "08:30:00",
+      "pallets": [
+        {
+          "id": "P-20261226-01-000",
+          "sku": "N042",
+          "boxes": 34,
+          "gross_weight_kg": 695.8,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "1F-R06-L02-B05"
+        },
+        {
+          "id": "P-20261226-01-001",
+          "sku": "N008",
+          "boxes": 25,
+          "gross_weight_kg": 309.8,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "B1-R02-L02-B01"
+        }
+      ]
+    },
+    {
+      "event_id": 2,
+      "time": "17:41:00",
+      "pallets": [
+        {
+          "id": "P-20261226-02-000",
+          "sku": "N005",
+          "boxes": 18,
+          "gross_weight_kg": 168.6,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "B1-R02-L02-B05"
+        },
+        {
+          "id": "P-20261226-02-001",
+          "sku": "N039",
+          "boxes": 13,
+          "gross_weight_kg": 520.1,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "2F-R09-L02-B03"
+        },
+        {
+          "id": "P-20261226-02-002-part1",
+          "sku": "N027",
+          "boxes": 30,
+          "gross_weight_kg": 361.2,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "1F-R06-L01-B03"
+        },
+        {
+          "id": "P-20261226-02-002-part2",
+          "sku": "N027",
+          "boxes": 4,
+          "gross_weight_kg": 48.2,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "2F-R08-L01-B05"
+        }
+      ]
+    },
+    {
+      "event_id": 3,
+      "time": "15:59:00",
+      "pallets": [
+        {
+          "id": "P-20261226-03-000",
+          "sku": "N037",
+          "boxes": 15,
+          "gross_weight_kg": 650.0,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "2F-R08-L02-B04"
+        },
+        {
+          "id": "P-20261226-03-001-part1",
+          "sku": "N005",
+          "boxes": 18,
+          "gross_weight_kg": 135.9,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "1F-R05-L02-B01"
+        },
+        {
+          "id": "P-20261226-03-001-part2",
+          "sku": "N005",
+          "boxes": 11,
+          "gross_weight_kg": 83.1,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "1F-R05-L01-B05"
+        },
+        {
+          "id": "P-20261226-03-002-part1",
+          "sku": "N032",
+          "boxes": 18,
+          "gross_weight_kg": 140.8,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "1F-R05-L01-B03"
+        },
+        {
+          "id": "P-20261226-03-002-part2",
+          "sku": "N032",
+          "boxes": 11,
+          "gross_weight_kg": 86.1,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "B1-R03-L01-B04"
+        },
+        {
+          "id": "P-20261226-03-003",
+          "sku": "N034",
+          "boxes": 29,
+          "gross_weight_kg": 468.3,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "2F-R08-L02-B02"
+        }
+      ]
+    },
+    {
+      "event_id": 4,
+      "time": "17:50:00",
+      "pallets": [
+        {
+          "id": "P-20261226-04-000",
+          "sku": "N038",
+          "boxes": 15,
+          "gross_weight_kg": 255.5,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "B1-R04-L01-B03"
+        },
+        {
+          "id": "P-20261226-04-001-part1",
+          "sku": "N005",
+          "boxes": 18,
+          "gross_weight_kg": 163.0,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "B1-R01-L02-B03"
+        },
+        {
+          "id": "P-20261226-04-001-part2",
+          "sku": "N005",
+          "boxes": 15,
+          "gross_weight_kg": 135.9,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "2F-R09-L02-B01"
+        }
+      ]
+    },
+    {
+      "event_id": 5,
+      "time": "09:00:00",
+      "pallets": [
+        {
+          "id": "P-20261226-05-000",
+          "sku": "N035",
+          "boxes": 36,
+          "gross_weight_kg": 605.0,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "2F-R09-L01-B05"
+        },
+        {
+          "id": "P-20261226-05-001",
+          "sku": "N015",
+          "boxes": 16,
+          "gross_weight_kg": 282.9,
+          "length_cm": 120,
+          "width_cm": 100,
+          "height_cm": 145,
+          "slot_id": "2F-R08-L01-B03"
+        }
+      ]
+    }
+  ],
+  "outbound": [
+    {
+      "event_id": 1,
+      "time": "17:28:00",
+      "pallet_ids": [
+        "P-20261223-03-001",
+        "P-20261217-03-002-part1",
+        "P-20261225-01-001",
+        "P-20261220-01-001"
+      ]
+    },
+    {
+      "event_id": 2,
+      "time": "13:06:00",
+      "pallet_ids": [
+        "P-20261222-02-001",
+        "P-20261218-04-002",
+        "P-20261225-01-000"
+      ]
+    },
+    {
+      "event_id": 3,
+      "time": "14:22:00",
+      "pallet_ids": [
+        "P-20261225-05-001",
+        "P-20261224-03-000",
+        "P-20261223-01-002"
+      ]
+    },
+    {
+      "event_id": 4,
+      "time": "15:51:00",
+      "pallet_ids": [
+        "P-20261223-04-001-part1",
+        "P-20261224-05-000",
+        "P-20261223-05-001-part1"
+      ]
+    },
+    {
+      "event_id": 5,
+      "time": "12:00:00",
+      "pallet_ids": [
+        "P-20261222-02-003",
+        "P-20261225-03-001",
+        "P-20261225-04-000"
+      ]
+    }
+  ]
+}
