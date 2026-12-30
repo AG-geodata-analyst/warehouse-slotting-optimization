@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "pallets": [
     {
       "id": "P-20261111-04-001",
@@ -8,20 +8,6 @@
       "boxes": 27,
       "gross_weight_kg": 427.9,
       "slot_id": "1F-R05-L02-B03"
-    },
-    {
-      "id": "P-20261115-01-002",
-      "sku": "N011",
-      "boxes": 23,
-      "gross_weight_kg": 224.2,
-      "slot_id": "B1-R04-L02-B01"
-    },
-    {
-      "id": "P-20261115-04-001",
-      "sku": "N036",
-      "boxes": 21,
-      "gross_weight_kg": 639.9,
-      "slot_id": "2F-R09-L01-B05"
     },
     {
       "id": "P-20261120-05-001",
@@ -36,20 +22,6 @@
       "boxes": 20,
       "gross_weight_kg": 344.0,
       "slot_id": "B1-R03-L01-B03"
-    },
-    {
-      "id": "P-20261121-02-000-part2",
-      "sku": "N023",
-      "boxes": 13,
-      "gross_weight_kg": 306.3,
-      "slot_id": "2F-R10-L02-B05"
-    },
-    {
-      "id": "P-20261121-03-002",
-      "sku": "N042",
-      "boxes": 25,
-      "gross_weight_kg": 117.7,
-      "slot_id": "2F-R10-L02-B01"
     },
     {
       "id": "P-20261121-04-000",
@@ -71,13 +43,6 @@
       "boxes": 6,
       "gross_weight_kg": 165.7,
       "slot_id": "1F-R05-L01-B05"
-    },
-    {
-      "id": "P-20261122-03-001-part1",
-      "sku": "N028",
-      "boxes": 24,
-      "gross_weight_kg": 199.0,
-      "slot_id": "2F-R08-L01-B01"
     },
     {
       "id": "P-20261122-03-002-part1",
@@ -122,13 +87,6 @@
       "slot_id": "2F-R10-L01-B05"
     },
     {
-      "id": "P-20261124-04-000",
-      "sku": "N042",
-      "boxes": 17,
-      "gross_weight_kg": 415.0,
-      "slot_id": "B1-R03-L02-B03"
-    },
-    {
       "id": "P-20261124-04-002",
       "sku": "N017",
       "boxes": 30,
@@ -169,13 +127,6 @@
       "boxes": 26,
       "gross_weight_kg": 184.4,
       "slot_id": "B1-R04-L01-B03"
-    },
-    {
-      "id": "P-20261126-02-000",
-      "sku": "N016",
-      "boxes": 29,
-      "gross_weight_kg": 651.8,
-      "slot_id": "1F-R06-L02-B05"
     },
     {
       "id": "P-20261126-02-002",
@@ -227,13 +178,6 @@
       "slot_id": "B1-R02-L01-B04"
     },
     {
-      "id": "P-20261127-01-001",
-      "sku": "N035",
-      "boxes": 16,
-      "gross_weight_kg": 216.9,
-      "slot_id": "B1-R03-L01-B05"
-    },
-    {
       "id": "P-20261127-02-000",
       "sku": "N006",
       "boxes": 17,
@@ -248,25 +192,11 @@
       "slot_id": "2F-R10-L01-B04"
     },
     {
-      "id": "P-20261127-02-002",
-      "sku": "N038",
-      "boxes": 35,
-      "gross_weight_kg": 554.6,
-      "slot_id": "2F-R08-L02-B05"
-    },
-    {
       "id": "P-20261127-03-000",
       "sku": "N002",
       "boxes": 13,
       "gross_weight_kg": 412.5,
       "slot_id": "1F-R06-L02-B02"
-    },
-    {
-      "id": "P-20261127-03-001",
-      "sku": "N034",
-      "boxes": 30,
-      "gross_weight_kg": 614.5,
-      "slot_id": "B1-R03-L01-B04"
     },
     {
       "id": "P-20261127-03-002",
@@ -297,13 +227,6 @@
       "slot_id": "B1-R04-L01-B01"
     },
     {
-      "id": "P-20261128-02-000",
-      "sku": "N023",
-      "boxes": 15,
-      "gross_weight_kg": 550.8,
-      "slot_id": "1F-R05-L01-B01"
-    },
-    {
       "id": "P-20261128-02-001",
       "sku": "N032",
       "boxes": 18,
@@ -318,32 +241,11 @@
       "slot_id": "2F-R09-L02-B01"
     },
     {
-      "id": "P-20261128-02-003",
-      "sku": "N003",
-      "boxes": 28,
-      "gross_weight_kg": 186.4,
-      "slot_id": "B1-R02-L02-B01"
-    },
-    {
       "id": "P-20261128-03-000",
       "sku": "N040",
       "boxes": 22,
       "gross_weight_kg": 215.7,
       "slot_id": "B1-R01-L02-B05"
-    },
-    {
-      "id": "P-20261128-03-001",
-      "sku": "N006",
-      "boxes": 33,
-      "gross_weight_kg": 332.7,
-      "slot_id": "2F-R09-L01-B03"
-    },
-    {
-      "id": "P-20261128-03-002",
-      "sku": "N040",
-      "boxes": 19,
-      "gross_weight_kg": 235.4,
-      "slot_id": "1F-R06-L02-B03"
     },
     {
       "id": "P-20261128-04-000",
@@ -430,13 +332,6 @@
       "slot_id": "2F-R08-L02-B01"
     },
     {
-      "id": "P-20261129-03-001-part1",
-      "sku": "N032",
-      "boxes": 18,
-      "gross_weight_kg": 197.9,
-      "slot_id": "1F-R07-L01-B01"
-    },
-    {
       "id": "P-20261129-03-001-part2",
       "sku": "N032",
       "boxes": 16,
@@ -484,6 +379,104 @@
       "boxes": 28,
       "gross_weight_kg": 664.9,
       "slot_id": "B1-R04-L01-B05"
+    },
+    {
+      "id": "P-20261130-01-000",
+      "sku": "N038",
+      "boxes": 13,
+      "gross_weight_kg": 332.6,
+      "slot_id": "1F-R05-L02-B01"
+    },
+    {
+      "id": "P-20261130-01-001-part1",
+      "sku": "N023",
+      "boxes": 18,
+      "gross_weight_kg": 139.9,
+      "slot_id": "1F-R07-L02-B01"
+    },
+    {
+      "id": "P-20261130-01-001-part2",
+      "sku": "N023",
+      "boxes": 3,
+      "gross_weight_kg": 23.3,
+      "slot_id": "B1-R02-L02-B03"
+    },
+    {
+      "id": "P-20261130-02-000",
+      "sku": "N043",
+      "boxes": 18,
+      "gross_weight_kg": 169.1,
+      "slot_id": "2F-R10-L02-B05"
+    },
+    {
+      "id": "P-20261130-02-001",
+      "sku": "N048",
+      "boxes": 32,
+      "gross_weight_kg": 696.0,
+      "slot_id": "B1-R03-L01-B01"
+    },
+    {
+      "id": "P-20261130-03-000",
+      "sku": "N017",
+      "boxes": 14,
+      "gross_weight_kg": 668.0,
+      "slot_id": "1F-R06-L02-B05"
+    },
+    {
+      "id": "P-20261130-03-001",
+      "sku": "N038",
+      "boxes": 28,
+      "gross_weight_kg": 499.9,
+      "slot_id": "2F-R09-L01-B01"
+    },
+    {
+      "id": "P-20261130-03-002",
+      "sku": "N002",
+      "boxes": 14,
+      "gross_weight_kg": 240.8,
+      "slot_id": "2F-R10-L01-B01"
+    },
+    {
+      "id": "P-20261130-04-000",
+      "sku": "N005",
+      "boxes": 18,
+      "gross_weight_kg": 240.1,
+      "slot_id": "2F-R09-L01-B05"
+    },
+    {
+      "id": "P-20261130-04-001",
+      "sku": "N006",
+      "boxes": 20,
+      "gross_weight_kg": 716.2,
+      "slot_id": "B1-R01-L01-B04"
+    },
+    {
+      "id": "P-20261130-05-000",
+      "sku": "N009",
+      "boxes": 14,
+      "gross_weight_kg": 537.1,
+      "slot_id": "B1-R04-L02-B01"
+    },
+    {
+      "id": "P-20261130-05-001",
+      "sku": "N043",
+      "boxes": 20,
+      "gross_weight_kg": 414.1,
+      "slot_id": "B1-R04-L02-B05"
+    },
+    {
+      "id": "P-20261130-05-002",
+      "sku": "N021",
+      "boxes": 16,
+      "gross_weight_kg": 298.8,
+      "slot_id": "2F-R10-L02-B01"
+    },
+    {
+      "id": "P-20261130-05-003",
+      "sku": "N047",
+      "boxes": 23,
+      "gross_weight_kg": 137.5,
+      "slot_id": "2F-R08-L01-B01"
     }
   ]
 }
